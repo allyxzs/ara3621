@@ -1,0 +1,10 @@
+name: ara3621
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coast & Harbors Scale & Distance Calculator — converts map measurements for coastal legs: real distance and area from the scale you type in (ARA 3621, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3621:
+    main: src/main.cr
